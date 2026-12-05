@@ -242,7 +242,7 @@
 
     <!-- Horário de sincronização -->
     <text x="768" y="0" text-anchor="end" class="font-sans footer-desc">
-      Última telemetria: <tspan fill="#f0f6fc" font-weight="600">04/12/2026 08:53 BRT</tspan>
+      Última telemetria: <tspan fill="#f0f6fc" font-weight="600">05/12/2026 01:58 BRT</tspan>
     </text>
   </g>
 </svg>
